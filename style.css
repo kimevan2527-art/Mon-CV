@@ -1,0 +1,144 @@
+
+/* STYLE GENERAL */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    margin: 0;
+}
+
+/* CONTENEUR DU CV */
+.cv {
+    width: 800px;
+    margin: 30px auto;
+    background-color: white;
+}
+
+/* COLONNE GAUCHE */
+.gauche {
+    width: 280px;
+    background-color: #172b4d;
+    color: white;
+    padding: 20px;
+    float: left;
+}
+
+/* PHOTO */
+.photo {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+/* NOM ET PRENOM */
+.gauche h1,
+.gauche h2 {
+    text-align: center;
+}
+
+/* TITRES GAUCHE */
+.gauche h3 {
+    border-bottom: 2px solid white;
+    padding-bottom: 8px;
+    margin-top: 30px;
+}
+
+/* INFORMATIONS */
+.gauche p,
+.gauche li {
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+/* LIENS */
+.gauche a {
+    color: white;
+}
+
+/* COLONNE DROITE */
+.droite {
+    width: 420px;
+    padding: 20px;
+    float: right;
+}
+
+/* TITRES DROITE */
+.droite h2 {
+    color: #172b4d;
+    border-bottom: 2px solid #172b4d;
+    padding-bottom: 8px;
+}
+
+/* PARAGRAPHES */
+.droite p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* PROJETS */
+.projet {
+    margin-bottom: 25px;
+    padding-left: 10px;
+    border-left: 3px solid #172b4d;
+}
+
+/* RESPONSIVE TABLETTE */
+@media screen and (max-width: 850px) {
+
+    .cv {
+        width: 95%;
+    }
+
+    .gauche {
+        width: 32%;
+        padding: 15px;
+    }
+
+    .droite {
+        width: 58%;
+        padding: 15px;
+    }
+
+    .photo {
+        width: 120px;
+        height: 120px;
+    }
+}
+
+/* RESPONSIVE TELEPHONE */
+@media screen and (max-width: 600px) {
+
+    body {
+        margin: 0;
+    }
+
+    .cv {
+        width: 100%;
+        margin: 0;
+    }
+
+    .gauche {
+        width: auto;
+        float: none;
+        padding: 25px;
+    }
+
+    .droite {
+        width: auto;
+        float: none;
+        padding: 25px;
+    }
+
+    .photo {
+        width: 150px;
+        height: 150px;
+        display: block;
+        margin: 0 auto 20px;
+    }
+
+    .gauche h1,
+    .gauche h2 {
+        text-align: center;
+    }
+}
